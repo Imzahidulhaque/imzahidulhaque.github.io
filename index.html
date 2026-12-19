@@ -1,182 +1,85 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Professional and academic portfolio of Mohammed Zahidul Haque — HR, analytics and research.">
-  <meta name="theme-color" content="#10243a">
-  <title>Mohammed Zahidul Haque | HR, Analytics & Research</title>
-  <style>
-    :root {
-      --ink:#17283b; --muted:#5d6d7e; --navy:#10243a; --blue:#2463a6;
-      --pale:#eef4fa; --line:#dce5ee; --paper:#ffffff; --accent:#c8e0f5;
-      --max:1080px;
-    }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; color:var(--ink); background:#f6f8fb; font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
-    a { color:var(--blue); text-decoration:none; }
-    a:hover { text-decoration:underline; }
-    .wrap { width:min(var(--max), calc(100% - 40px)); margin:auto; }
-    header { background:var(--navy); color:#fff; padding:22px 0; }
-    .nav { display:flex; justify-content:space-between; align-items:center; gap:18px; flex-wrap:wrap; }
-    .brand { font-weight:750; letter-spacing:.02em; }
-    nav { display:flex; gap:20px; flex-wrap:wrap; }
-    nav a { color:#e3edf7; font-size:.93rem; }
-    .hero { background:linear-gradient(125deg,#10243a 0%,#183c5c 65%,#285d85 100%); color:#fff; padding:86px 0 78px; }
-    .eyebrow { color:#c8e0f5; text-transform:uppercase; letter-spacing:.15em; font-size:.76rem; font-weight:700; }
-    h1 { font-size:clamp(2.4rem,6vw,4.7rem); line-height:1.06; letter-spacing:-.045em; margin:16px 0; max-width:850px; }
-    .hero p { color:#e1ebf4; font-size:1.15rem; max-width:720px; margin:0 0 28px; }
-    .tags { display:flex; gap:9px; flex-wrap:wrap; margin:25px 0 30px; }
-    .tag { border:1px solid #7898b5; color:#f0f6fb; border-radius:99px; padding:6px 12px; font-size:.84rem; }
-    .actions { display:flex; gap:12px; flex-wrap:wrap; }
-    .btn { display:inline-block; padding:11px 17px; border-radius:8px; font-weight:650; }
-    .btn.primary { background:#fff; color:var(--navy); }
-    .btn.secondary { border:1px solid #9bb6cd; color:#fff; }
-    main { padding:36px 0 70px; }
-    section { margin:0 0 22px; scroll-margin-top:22px; }
-    .panel { background:var(--paper); border:1px solid var(--line); border-radius:15px; padding:clamp(22px,4vw,36px); box-shadow:0 8px 26px rgba(22,44,68,.045); }
-    h2 { font-size:1.65rem; letter-spacing:-.025em; margin:0 0 14px; color:var(--navy); }
-    h3 { font-size:1.08rem; margin:0 0 7px; color:var(--navy); }
-    p { margin:0 0 13px; }
-    .lead { color:#34495e; font-size:1.06rem; max-width:850px; }
-    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:15px; }
-    .card { border:1px solid var(--line); border-radius:11px; padding:19px; background:#fff; }
-    .meta { color:var(--muted); font-size:.88rem; margin-bottom:8px; }
-    ul { padding-left:20px; margin:8px 0 0; }
-    li { margin:5px 0; }
-    .notice { background:var(--pale); border-left:4px solid var(--blue); border-radius:7px; padding:14px 16px; color:#34495e; font-size:.93rem; }
-    .skills { display:flex; flex-wrap:wrap; gap:9px; }
-    .skill { background:#eef3f8; color:#29445e; border-radius:7px; padding:7px 10px; font-size:.9rem; }
-    .contact { display:flex; gap:12px; flex-wrap:wrap; margin-top:18px; }
-    footer { background:#0c1c2d; color:#c9d5df; padding:25px 0; font-size:.88rem; }
-    footer a { color:#e8f2fa; }
-    @media (max-width:700px) {
-      .grid { grid-template-columns:1fr; }
-      .hero { padding:65px 0 58px; }
-      nav { gap:12px; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mohammed Zahidul Haque — HR, analytics and research portfolio.">
+<meta name="theme-color" content="#0b1220">
+<title>Mohammed Zahidul Haque — People × Data × Research</title>
+<style>
+:root{--bg:#0b1220;--panel:#111c2e;--panel2:#15243a;--ink:#edf4fb;--muted:#a5b5c8;--line:#263951;--mint:#7ce7c4;--blue:#8ab8ff;--gold:#f5c879;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}a:hover{color:var(--mint)}.wrap{width:min(var(--max),calc(100% - 42px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(11,18,32,.88);backdrop-filter:blur(14px);border-bottom:1px solid rgba(138,184,255,.13)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-weight:800;letter-spacing:.04em;font-size:.9rem}.logo span{color:var(--mint)}nav{display:flex;gap:22px;flex-wrap:wrap}nav a{font-size:.87rem;color:var(--muted)}
+.hero{position:relative;overflow:hidden;padding:94px 0 82px;background:radial-gradient(ellipse at 82% 22%,rgba(63,125,174,.25),transparent 38%),radial-gradient(ellipse at 12% 90%,rgba(50,179,148,.13),transparent 35%)}
+.hero:after{content:"";position:absolute;right:-90px;top:30px;width:440px;height:440px;border:1px solid rgba(124,231,196,.16);border-radius:50%;box-shadow:0 0 0 35px rgba(124,231,196,.025),0 0 0 75px rgba(124,231,196,.02);pointer-events:none}
+.kicker{display:flex;align-items:center;gap:10px;color:var(--mint);font-size:.76rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.dot{height:7px;width:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 14px var(--mint)}
+h1{font-size:clamp(3rem,8vw,6.2rem);line-height:.98;letter-spacing:-.065em;margin:25px 0 20px;max-width:900px}h1 em{font-style:normal;color:var(--mint)}.hero p{font-size:clamp(1.05rem,2vw,1.25rem);color:#bfcede;max-width:670px;margin:0}
+.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin-top:40px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:9px;border-radius:9px;padding:12px 17px;font-weight:750;font-size:.9rem}.primary{background:var(--mint);color:#092019}.outline{border:1px solid #40536b;color:var(--ink)}.micro{font-size:.78rem;color:var(--muted);max-width:270px}
+main{padding:34px 0 80px}.section{padding:38px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.num{color:var(--mint);font-size:.78rem;letter-spacing:.14em;font-weight:800}h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.045em;margin:5px 0 0}h3{font-size:1.08rem;margin:0 0 8px}.sub{color:var(--muted);max-width:520px;font-size:.9rem}
+.about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:18px}.card{background:linear-gradient(145deg,var(--panel),#101a2a);border:1px solid var(--line);border-radius:16px;padding:25px}.card p{color:#c2cfdd;margin:0 0 12px}.stat{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}.stat:last-child{border:0}.stat strong{color:var(--mint);font-size:1.1rem}.stat span{color:var(--muted);font-size:.88rem;text-align:right}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.project{position:relative;overflow:hidden;min-height:225px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}.project:before{content:"";position:absolute;width:160px;height:160px;border-radius:50%;right:-65px;top:-65px;background:radial-gradient(circle,rgba(124,231,196,.14),transparent 70%)}.project .label{color:var(--mint);font-size:.72rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.project h3{font-size:1.25rem;margin:13px 0 9px}.project p{color:#b5c4d4;font-size:.93rem;max-width:470px}.project .status{display:inline-block;border:1px solid #3b536c;border-radius:30px;padding:4px 9px;color:#c6d5e4;font-size:.72rem;margin-top:7px}
+.skills{display:flex;flex-wrap:wrap;gap:9px}.skill{padding:8px 12px;border-radius:8px;background:#172940;border:1px solid #2c4560;color:#d6e5f4;font-size:.87rem}
+.timeline{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu{border-left:2px solid var(--mint);padding:4px 0 4px 18px}.edu .type{color:var(--mint);font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;font-weight:800}.edu p{color:var(--muted);margin:4px 0 0}
+.contact{background:linear-gradient(120deg,#142b3b,#15243a);border:1px solid #31506a;border-radius:18px;padding:clamp(25px,5vw,45px);display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}.contact h2{margin-bottom:8px}.contact p{color:#bdcddd;margin:0}.contact-links{display:flex;gap:10px;flex-wrap:wrap}
+footer{padding:25px 0;color:#8193a8;font-size:.82rem}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:760px){.nav{height:auto;padding:17px 0;align-items:flex-start;flex-direction:column}nav{gap:13px}.hero{padding:70px 0 60px}.hero:after{right:-230px}.about-grid,.cards,.timeline{grid-template-columns:1fr}.section{padding:30px 0}.card{padding:21px}}
+</style>
 </head>
 <body>
-  <header>
-    <div class="wrap nav">
-      <div class="brand">MOHAMMED ZAHIDUL HAQUE</div>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a>
-        <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <div class="hero">
-    <div class="wrap">
-      <div class="eyebrow">Professional & Academic Portfolio</div>
-      <h1>HR. Analytics.<br>Research.</h1>
-      <p>Exploring how people data, quantitative methods and technology can support better workforce and organizational decisions.</p>
-      <div class="tags">
-        <span class="tag">Human Resources</span><span class="tag">People Analytics</span>
-        <span class="tag">Quantitative Research</span><span class="tag">Python & NLP</span>
-      </div>
-      <div class="actions">
-        <a class="btn primary" href="#research">Explore my work</a>
-        <a class="btn secondary" href="https://github.com/Imzahidulhaque" target="_blank" rel="noopener">GitHub profile ↗</a>
-      </div>
-    </div>
+<header><div class="wrap nav">
+  <a class="logo" href="#top">MZH<span> /</span> PORTFOLIO</a>
+  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#education">Education</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+</div></header>
+<div id="top" class="hero"><div class="wrap">
+  <div class="kicker"><span class="dot"></span> Professional & Academic Portfolio</div>
+  <h1>People <em>×</em> Data<br><em>×</em> Research.</h1>
+  <p>I'm Mohammed Zahidul Haque. I explore how human resource management, quantitative thinking and technology can come together to understand people and improve organizational decisions.</p>
+  <div class="hero-bottom">
+    <div class="actions"><a class="btn primary" href="#research">Explore my work ↘</a><a class="btn outline" href="https://github.com/Imzahidulhaque" target="_blank" rel="noopener">GitHub profile ↗</a></div>
+    <div class="micro">Human Resources · People Analytics · Quantitative Research · Python & NLP</div>
   </div>
-
-  <main class="wrap">
-    <section id="about" class="panel">
-      <h2>About</h2>
-      <p class="lead">I am Mohammed Zahidul Haque, with an academic background in Human Resource Management, Mathematics and Computer Science. My interests sit at the intersection of HR, analytics and applied research.</p>
-      <p>I am interested in using quantitative approaches and analytical tools to understand employee experiences, workforce patterns and organizational challenges. I am developing a portfolio of research and technical projects that connect management questions with evidence and data.</p>
-      <p>My current areas of focus include People Analytics, employee engagement, quantitative research, Python-based analysis, text mining and natural language processing.</p>
-    </section>
-
-    <section id="education" class="panel">
-      <h2>Education</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>Master of Business Administration (MBA)</h3>
-          <div class="meta">Human Resources</div>
-          <p>Academic foundation in human resource management and organizational practices.</p>
-        </div>
-        <div class="card">
-          <h3>Bachelor of Science (BSc)</h3>
-          <div class="meta">Mathematics and Computer Science</div>
-          <p>Academic foundation in quantitative reasoning, mathematics and computing.</p>
-        </div>
-      </div>
-      <p class="meta" style="margin-top:14px">University names, study dates and relevant coursework can be added when confirmed.</p>
-    </section>
-
-    <section id="research" class="panel">
-      <h2>Research</h2>
-      <div class="card">
-        <div class="meta">HR Research · Quantitative analysis · Sample of 124 employees</div>
-        <h3>Employee Welfare Initiatives, Satisfaction and Work Quality</h3>
-        <p>A quantitative research project examining employee welfare initiatives in relation to employee satisfaction and work quality. The project uses a sample of 124 employees and aims to translate the research evidence into practical, data-informed recommendations for leadership.</p>
-        <p><strong>Research focus</strong></p>
-        <ul>
-          <li>Employee welfare initiatives and employee experience.</li>
-          <li>Employee satisfaction and perceived work quality.</li>
-          <li>Quantitative interpretation and evidence-based recommendations.</li>
-        </ul>
-        <p style="margin-top:14px"><strong>Research materials:</strong> The original research report is available. A public summary, methods and verified findings can be added after the report is reviewed and cleared for sharing.</p>
-      </div>
-      <div class="card" style="margin-top:15px">
-        <div class="meta">Independent community research · 2027 initiative</div>
-        <h3>ROSHAN 2027 — Ashraf Nagar Community Survey</h3>
-        <p>An independent community needs-assessment initiative intended to understand household and individual perspectives on local priorities in Ashraf Nagar.</p>
-        <p><strong>Planned approach:</strong> A hybrid household-and-individual survey, structured questions, Likert-scale items and descriptive analysis. Findings and recommendations will be published only after fieldwork, analysis and appropriate community permissions.</p>
-        <div class="notice">Status: Project planning and research design. Do not interpret this as completed fieldwork or published findings.</div>
-      </div>
-    </section>
-
-    <section id="projects" class="panel">
-      <h2>Projects & Technical Work</h2>
-      <div class="grid">
-        <div class="card">
-          <div class="meta">Planned portfolio project</div>
-          <h3>Python for HR Analytics</h3>
-          <p>Developing practical workflows for data cleaning, exploratory analysis, workforce metrics and visualization using appropriately sourced or synthetic demonstration data.</p>
-        </div>
-        <div class="card">
-          <div class="meta">Planned portfolio project</div>
-          <h3>NLP & Employee Feedback Analysis</h3>
-          <p>Exploring text preprocessing, sentiment analysis and text classification to demonstrate how unstructured feedback can be analyzed responsibly.</p>
-        </div>
-      </div>
-      <p class="meta" style="margin-top:14px">Project pages and repository links will be added when the work is completed and published.</p>
-    </section>
-
-    <section id="skills" class="panel">
-      <h2>Areas of Knowledge & Interest</h2>
-      <div class="skills">
-        <span class="skill">Human Resource Management</span><span class="skill">People Analytics</span>
-        <span class="skill">Quantitative Research</span><span class="skill">Research Methodology</span>
-        <span class="skill">Python</span><span class="skill">Text Mining</span>
-        <span class="skill">Data Modelling</span><span class="skill">Natural Language Processing</span>
-        <span class="skill">Employee Engagement</span><span class="skill">Workforce Strategy</span>
-        <span class="skill">Organizational Behaviour</span>
-      </div>
-      <p class="meta" style="margin-top:14px">This list reflects areas of background and interest; proficiency levels should be demonstrated through project work and evidence.</p>
-    </section>
-
-    <section id="contact" class="panel">
-      <h2>Contact</h2>
-      <p class="lead">For professional opportunities, research discussions and academic collaboration, you can reach me through the channels below.</p>
-      <div class="contact">
-        <a class="btn primary" style="background:var(--navy);color:white" href="mailto:zahidulhaqmohammed@gmail.com">Email me</a>
-        <a class="btn" style="border:1px solid var(--line)" href="https://github.com/Imzahidulhaque" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" style="border:1px solid var(--line)" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
-      <p class="meta" style="margin-top:17px">LinkedIn profile URL and ORCID ID can be added once confirmed.</p>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">© <span id="year">2026</span> Mohammed Zahidul Haque · HR | Analytics | Research</div>
-  </footer>
-</body>
-</html>
+</div></div>
+<main class="wrap">
+<section id="about" class="section">
+  <div class="section-head"><div><div class="num">01 / PROFILE</div><h2>Curious about people.<br>Grounded in evidence.</h2></div><div class="sub">An interdisciplinary perspective shaped by management, mathematics and computing.</div></div>
+  <div class="about-grid">
+    <div class="card"><p>I am an HR and analytics professional with an academic background in Human Resource Management, Mathematics and Computer Science.</p><p>My interests include People Analytics, employee experience, quantitative research, data modelling, text mining and natural language processing. I am building practical projects that connect organizational questions with structured analysis and clear communication.</p><p>This portfolio documents my learning, research interests and project work. It will grow as I complete and validate new work.</p></div>
+    <div class="card"><div class="stat"><strong>HR</strong><span>People & organizations</span></div><div class="stat"><strong>DATA</strong><span>Quantitative thinking</span></div><div class="stat"><strong>RESEARCH</strong><span>Questions, methods, evidence</span></div></div>
+  </div>
+</section>
+<section id="education" class="section">
+  <div class="section-head"><div><div class="num">02 / EDUCATION</div><h2>Academic foundation</h2></div></div>
+  <div class="timeline">
+    <div class="card edu"><div class="type">Postgraduate</div><h3>Master of Business Administration</h3><p>Human Resources</p></div>
+    <div class="card edu"><div class="type">Undergraduate</div><h3>Bachelor of Science</h3><p>Mathematics and Computer Science</p></div>
+  </div>
+  <p class="sub" style="margin-top:14px">Institution names, dates and coursework can be added once confirmed.</p>
+</section>
+<section id="research" class="section">
+  <div class="section-head"><div><div class="num">03 / RESEARCH</div><h2>Questions worth investigating.</h2></div><div class="sub">Research summaries will be expanded with verified methods and findings.</div></div>
+  <div class="cards">
+    <article class="project"><div class="label">HR · Quantitative research</div><h3>Employee Welfare, Satisfaction & Work Quality</h3><p>A study based on a sample of 124 employees examining employee welfare initiatives, satisfaction and work quality, with the aim of informing evidence-based leadership recommendations.</p><span class="status">Original research report available</span></article>
+    <article class="project"><div class="label">Independent community research · 2027</div><h3>ROSHAN 2027</h3><p>An Ashraf Nagar community needs-assessment initiative. The planned hybrid survey combines household-level and individual perspectives, with structured and Likert-scale questions.</p><span class="status">Planning / research design</span></article>
+  </div>
+  <p class="sub" style="margin-top:14px">Detailed findings from the 124-employee study will be added after reviewing the original report and confirming what can be shared. ROSHAN findings will be added only after fieldwork and analysis.</p>
+</section>
+<section id="projects" class="section">
+  <div class="section-head"><div><div class="num">04 / PROJECT LAB</div><h2>Building with data.</h2></div><div class="sub">Planned technical demonstrations — links will be added when completed.</div></div>
+  <div class="cards">
+    <article class="project"><div class="label">Python · People Analytics</div><h3>HR Data Exploration</h3><p>A practical workflow for data cleaning, exploratory analysis, workforce metrics and visualization using appropriately sourced or synthetic demonstration data.</p><span class="status">Planned project</span></article>
+    <article class="project"><div class="label">NLP · Text Mining</div><h3>Understanding Employee Feedback</h3><p>A learning project exploring text preprocessing, sentiment analysis and text classification for responsibly analyzing unstructured feedback.</p><span class="status">Planned project</span></article>
+  </div>
+</section>
+<section class="section">
+  <div class="section-head"><div><div class="num">05 / TOOLKIT</div><h2>Areas of focus</h2></div></div>
+  <div class="skills"><span class="skill">Human Resource Management</span><span class="skill">People Analytics</span><span class="skill">Quantitative Research</span><span class="skill">Research Methodology</span><span class="skill">Python</span><span class="skill">Data Modelling</span><span class="skill">Text Mining</span><span class="skill">Natural Language Processing</span><span class="skill">Employee Engagement</span><span class="skill">Workforce Strategy</span><span class="skill">Organizational Behaviour</span></div>
+  <p class="sub" style="margin-top:14px">These are areas of background and interest; individual proficiency should be demonstrated through completed work.</p>
+</section>
+<section id="contact" class="section" style="border:0">
+  <div class="contact"><div><div class="num">06 / GET IN TOUCH</div><h2>Let's connect ideas.</h2><p>For professional opportunities, research discussions and academic collaboration.</p></div><div class="contact-links"><a class="btn primary" href="mailto:zahidulhaqmohammed@gmail.com">Email me ↗</a><a class="btn outline" href="https://github.com/Imzahidulhaque" target="_blank" rel="noopener">GitHub ↗</a></div></div>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Mohammed Zahidul Haque</span><span>People × Data × Research</span></div></footer>
+</body></html>

@@ -1,36 +1,18 @@
-# Mohammed Zahidul Haque — Professional Portfolio
+# Creative Portfolio — Mohammed Zahidul Haque
 
-A responsive, static HTML portfolio for GitHub Pages.
+## Replace the current GitHub Pages website
 
-## Publish this site
+1. Download and extract this ZIP.
+2. Open the repository `Imzahidulhaque.github.io`.
+3. Open `index.html` and choose the edit (pencil) option, or use **Add file → Upload files**.
+4. Upload the new `index.html` to the repository root and confirm **Commit changes**. If GitHub asks whether to replace the existing file, confirm the replacement.
+5. Keep the repository's Pages setting on `main` and `/(root)`.
+6. Wait for GitHub Pages to redeploy, then refresh `https://imzahidulhaque.github.io/`.
 
-1. Sign in to GitHub as `Imzahidulhaque`.
-2. Create a **new public repository** named exactly `Imzahidulhaque.github.io`.
-3. Upload `index.html` from this folder to the repository root. You can also upload this `README.md`.
-4. In the repository, open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch **main** and folder **/(root)**, then save.
-7. Wait for the Pages deployment to finish. Your site should appear at:
-   `https://imzahidulhaque.github.io`
+This is a single-file, responsive HTML site. No build process or external libraries are needed.
 
-GitHub Pages may take several minutes to publish after the first deployment.
-
-## Update your site
-
-Edit `index.html` in GitHub (pencil icon), make changes, and commit them. GitHub Pages republishes the site after the commit.
-
-## Before sharing publicly
-
-- Confirm your education dates and institution names.
-- Review the original 124-employee research report before publishing detailed findings, charts, or conclusions.
-- Obtain permission before sharing any participant-level data. Do not publish names, contact details, or identifiable employee information.
-- Keep ROSHAN 2027 labelled as planned/ongoing until fieldwork and analysis are complete.
-- Add your actual LinkedIn profile URL and ORCID identifier when ready.
-- If you later upload a CV, use a public-safe PDF with personal identifiers removed where appropriate.
-
-## Files
-
-- `index.html` — complete website, styling and content.
-- `README.md` — these publishing instructions.
-
-No build tools, paid hosting, JavaScript framework or external libraries are required.
+## Accuracy and privacy
+- The 124-employee research description is limited to information supplied by the owner. Add detailed results only after checking the original report and sharing permissions.
+- ROSHAN 2027 is clearly marked as planning/research design, not completed fieldwork.
+- The Python and NLP entries are marked as planned projects until completed.
+- Add institution names and dates only after confirming them.
